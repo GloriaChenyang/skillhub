@@ -1,0 +1,3 @@
+display_name: SEO Keyword & URL Tagging
+short_description: Classify keyword and landing-page exports.
+default_prompt: 请使用这个技能为关键词或落地页 URL 表格新增“关键词类型”/“落地页类型”列，必要时生成竞品候选复核页，并把多标签行拆成一标签一行。

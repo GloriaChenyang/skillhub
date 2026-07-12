@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI影像竞品日报"
+  short_description: "生成AI影像竞品日报并核验来源"
+  default_prompt: "Use $aily-aiimage-daily-report to generate today's AI影像竞品日报 as a local report."
